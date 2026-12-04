@@ -22,5 +22,31 @@ enemies and weapon were placed by hand. None of them is a level from the shipped
 | 10_railgun_containment | Railgun discharge at a shielded Revenant in containment |
 | 11_plasma_rifle_med_bay | Plasma rifle vs. a Plague Hulk in the med bay |
 
+### Set 2 — real special rooms, halls and regions
+
+Shots 12–29 come from generated floors in the real game (different seeds, rooms and camera
+positions), with enemies added and the weapon chosen for the shot.
+
+| File | Scene |
+|---|---|
+| 12_chaingun_power_plant | Power plant reactor core, Sapper and Linker |
+| 13_arc_cannon_cryo_bay | Cryo bay sleeper pods, Auric Sentinel |
+| 14_incinerator_gore_nest | Gore nest breach heart, Leaper and broodlings |
+| 15_assault_rifle_salvage_bay | Salvage bay scrap compactor, Iron Stalker |
+| 16_double_barrel_corridor | Long service corridor, Gore Biter |
+| 17_chaingun_plague_hulk_med_bay | Medical bay, Plague Hulk up close |
+| 18_arc_cannon_xeno_lab | Research lab xeno chamber, Mire Wraith |
+| 19_shotgun_shell_brute_armory | Armory, Shell Brute charging |
+| 20_railgun_server_room | Server room racks, acid drone |
+| 21_rocket_launcher_exit_portal | Exit portal chamber, Void Shroud |
+| 22_chaingun_revenant_hall | White-panel hall, shielded Revenant |
+| 23_double_barrel_gore_biter_hall | Narrow hall, Gore Biter |
+| 24_yellow_vault_door | Yellow keycard vault door at the end of a hall |
+| 25_research_wing_vortex_eye | Research Wing region, Vortex Eye |
+| 26_research_wing_flesh_corridor | Research Wing corridor overgrown with burning flesh, Sump Wretch |
+| 27_research_wing_ghoul | Research Wing docking hall, Ghoul |
+| 28_outpost_upgrade_bay | The Outpost hub: upgrade machine and shop |
+| 29_outpost_region_portal | The Outpost hub: region portal |
+
 Google Play takes at most 8 phone screenshots. The order above is the suggested priority.
-Use 01–08 for the phone slot. 7-inch and 10-inch tablet slots also accept 1920 x 1080 and can take the rest.
+Use 01–08 for the phone slot, or mix in set 2 for more variety (for example 02, 03, 07, 12, 14, 18, 21, 26). 7-inch and 10-inch tablet slots also accept 1920 x 1080 and can take the rest.
